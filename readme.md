@@ -1,0 +1,1 @@
+Hi there, I am learning about llms, rag, tokenization, fine-tuning. Feel free to take a look.
